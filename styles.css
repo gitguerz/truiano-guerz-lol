@@ -1,0 +1,84 @@
+/* Matt Truiano: transfer paper, violet stencil ink, a lamp in a dark room. */
+:root {
+  --night: #17131a;       /* the studio with the lights off */
+  --paper: #efe6d6;       /* stencil transfer paper */
+  --violet: #4b2e83;      /* stencil ink */
+  --lilac: #c9b7f2;       /* violet, light enough to read on night */
+  --red: #b3301c;         /* his roses */
+  --gold: #e0a33a;        /* his gold */
+  --ink: #1d1820;         /* reading color on paper */
+  --serif: 'Instrument Serif', Georgia, serif;            /* headings */
+  --sans: 'Hanken Grotesk', 'Helvetica Neue', Arial, sans-serif; /* everything else */
+}
+* { box-sizing: border-box; }                                   /* padding counts inside the width */
+html { scroll-behavior: smooth; }                               /* links glide */
+body { margin: 0; background: var(--night); color: #f3ede4; font: 400 1.125rem/1.6 var(--sans); } /* page basics */
+img, iframe, canvas { display: block; max-width: 100%; }        /* no surprise gaps */
+h1, h2 { font: 400 clamp(2.6rem, 6vw, 5.4rem)/.95 var(--serif); letter-spacing: -.01em; margin: 0; text-wrap: balance; } /* sign-painter serif */
+h2 { font-size: clamp(2.3rem, 5vw, 4.2rem); margin-bottom: 1rem; } /* section headings */
+p { margin: 0 0 1rem; max-width: 62ch; }                        /* comfortable line length */
+a { color: inherit; text-underline-offset: .2em; }              /* links stay underlined */
+:focus-visible { outline: 3px solid var(--gold); outline-offset: 3px; box-shadow: 0 0 0 6px var(--night); } /* two-tone focus ring */
+main:focus { outline: none; box-shadow: none; }                 /* the skip link lands here quietly */
+.skip { position: absolute; left: 1rem; top: -5rem; z-index: 9; background: var(--gold); color: var(--ink); padding: .8rem 1.2rem; } /* tucked away */
+.skip:focus { top: .5rem; }                                     /* appears for keyboards */
+.concept { padding: .45rem 1rem; background: #000; font-size: .9rem; text-align: center; } /* honest banner */
+.concept p { margin: 0; max-width: none; }                      /* one line */
+.top { display: flex; align-items: center; gap: 1.5rem; padding: .7rem clamp(1rem, 4vw, 3.5rem); } /* header row */
+.brand { margin-right: auto; font: 400 2rem/1 var(--serif); text-decoration: none; white-space: nowrap; padding: .3rem 0; } /* his name */
+.nav { display: flex; gap: 1.4rem; }                            /* section links */
+.nav a { padding: .6rem 0; font-weight: 600; text-decoration: none; } /* roomy targets */
+.nav a:hover { text-decoration: underline; }                    /* underline on hover */
+.btn { display: inline-flex; align-items: center; justify-content: center; min-height: 46px; padding: .55rem 1.2rem; border: 2px solid currentColor; border-radius: 999px; background: transparent; color: inherit; font: 800 1rem/1.2 var(--sans); text-decoration: none; white-space: nowrap; cursor: pointer; } /* pill buttons */
+.btn-main { background: var(--gold); border-color: var(--gold); color: var(--ink); } /* the main one */
+.btn:hover { background: #f3ede4; border-color: #f3ede4; color: var(--ink); } /* light on hover */
+.btn:active { translate: 0 2px; }                               /* a real press */
+
+/* ---------- hero ---------- */
+.hero { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); gap: clamp(1.5rem, 4vw, 4rem); align-items: center; min-height: min(48rem, calc(100svh - 6.4rem)); padding: .5rem clamp(1rem, 4vw, 3.5rem) 1.5rem; } /* words left, lamp right */
+.lede { margin-top: 1.2rem; color: #d9d0c4; }                  /* quieter intro, with room under the headline */
+.hint { min-height: 1.6em; font-weight: 800; color: var(--lilac); } /* what to do */
+.controls { display: flex; flex-wrap: wrap; gap: .7rem; }       /* buttons */
+.count { margin: .8rem 0 0; color: #d9d0c4; font-size: 1rem; }  /* which piece */
+.lamp { margin: 0; display: grid; justify-items: center; gap: .5rem; } /* the canvas and its caption */
+#sheet { width: auto; height: min(72svh, 44rem); aspect-ratio: 3 / 4; max-width: 100%; border-radius: 6px; cursor: none; touch-action: none; background: var(--paper); } /* the stencil sheet; dragging on a phone moves the lamp, not the page */
+.lamp figcaption { font: italic 400 1.25rem/1.2 var(--serif); color: #d9d0c4; } /* the piece's name */
+
+/* ---------- sections ---------- */
+section:not(.hero) { padding: clamp(3rem, 7vw, 6rem) clamp(1rem, 6vw, 7rem); } /* roomy */
+.work { background: var(--paper); color: var(--ink); }          /* the paper section */
+.work a { color: var(--violet); }                               /* violet links on paper */
+.work :focus-visible { box-shadow: 0 0 0 6px var(--paper); outline-color: var(--violet); } /* ring on paper */
+.grid { list-style: none; margin: 2rem 0 0; padding: 0; columns: 4 14rem; column-gap: 1rem; } /* masonry columns */
+.grid li { break-inside: avoid; margin-bottom: 1rem; }          /* photos don't split */
+.grid img { width: 100%; height: auto; border-radius: 4px; }    /* full width of the column */
+.booking { background: var(--violet); }                         /* stencil violet band */
+.steps { margin: 1.5rem 0 2rem; padding: 0; list-style: none; counter-reset: s; display: grid; grid-template-columns: repeat(auto-fit, minmax(15rem, 1fr)); gap: 1.5rem; } /* four steps */
+.steps li { counter-increment: s; padding-top: 1rem; border-top: 2px solid var(--lilac); } /* one step */
+.steps li::before { content: counter(s); display: block; font: 400 3rem/1 var(--serif); color: var(--gold); } /* its number: this is a real sequence */
+.steps strong { display: block; font-size: 1.2rem; margin-bottom: .2rem; } /* its name */
+.go { display: flex; flex-wrap: wrap; gap: .8rem; margin: 0; }  /* buttons */
+.studio { display: grid; grid-template-columns: 1fr 1fr; gap: 3rem; } /* address and map */
+address { font-style: normal; font-size: 1.4rem; margin-bottom: 1rem; } /* the address */
+.studio iframe { width: 100%; height: 100%; min-height: 22rem; border: 0; border-radius: 6px; background: #2a2430; } /* map */
+.foot { padding: 1.5rem clamp(1rem, 6vw, 7rem); background: #000; font-size: 1rem; } /* sign-off */
+.foot p { margin: 0; max-width: 80ch; }                         /* tidy */
+
+/* ---------- smaller screens ---------- */
+@media (max-width: 960px) { .nav { display: none; } }           /* short page, no menu needed */
+@media (max-width: 760px) {
+  .top { gap: .6rem; padding-block: .5rem; }                    /* tight header */
+  .brand { font-size: 1.6rem; }                                 /* smaller name */
+  .top .btn { padding-inline: .8rem; font-size: .95rem; }       /* slimmer phone button */
+  .hero { grid-template-columns: minmax(0, 1fr); gap: .6rem; padding-top: .3rem; } /* stack */
+  .words { display: contents; }                                 /* lets the lamp slot in under the headline */
+  h1 { font-size: 2.4rem; order: 1; }                           /* headline first */
+  .lamp { order: 2; }                                           /* then the stencil */
+  #sheet { height: 40svh; }                                     /* leaves room for the buttons */
+  .hint { order: 3; margin: 0; }                                /* then what to do */
+  .controls { order: 4; }                                       /* then the buttons */
+  .count { order: 5; margin: 0; }                               /* then the count */
+  .lede { order: 6; }                                           /* the intro last */
+  .studio { grid-template-columns: minmax(0, 1fr); }            /* stack */
+}
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } } /* no gliding if you asked for none */

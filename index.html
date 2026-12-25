@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">                                                       <!-- text encoding -->
+  <meta name="viewport" content="width=device-width, initial-scale=1">         <!-- fit phones, zoom stays allowed -->
+  <title>Matt Truiano | Neotraditional Tattoo Artist at No Idols, NYC (concept by Guerz)</title> <!-- tab title and search headline -->
+  <meta name="description" content="Neotraditional tattoos by Matt Truiano at No Idols Tattoo, 75A Orchard St, New York. Request an appointment online. Website concept by Guerz."> <!-- search snippet -->
+  <meta name="robots" content="noindex">                                       <!-- a concept: stays out of search so it never competes with his real site -->
+  <link rel="canonical" href="https://truiano.guerz.lol/">                     <!-- the one true address of this page -->
+  <meta property="og:type" content="website">                                  <!-- link previews: what this is -->
+  <meta property="og:title" content="Matt Truiano | Neotraditional tattoos, NYC"> <!-- link previews: headline -->
+  <meta property="og:description" content="Hold the lamp over the stencil and see the finished piece. Website concept by Guerz."> <!-- link previews: blurb -->
+  <meta property="og:url" content="https://truiano.guerz.lol/">                <!-- link previews: address -->
+  <meta property="og:image" content="https://truiano.guerz.lol/images/og.jpg"> <!-- link previews: picture -->
+  <meta property="og:image:alt" content="A tattoo stencil lit up by a lamp, showing the finished neotraditional piece"> <!-- and its description -->
+  <meta name="twitter:card" content="summary_large_image">                     <!-- big picture on X -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">                  <!-- warm up the font server -->
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>         <!-- and its file server -->
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Hanken+Grotesk:wght@400;600;800&display=swap"> <!-- a tall serif like sign painting, a plain grotesk to read -->
+  <link rel="stylesheet" href="styles.css?v=20261225a">                        <!-- all the styles, date-stamped -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Matt Truiano",
+    "jobTitle": "Tattoo artist",
+    "url": "https://matttruiano.com/",
+    "email": "matt@matttruiano.com",
+    "worksFor": { "@type": "TattooParlor", "name": "No Idols Tattoo", "address": { "@type": "PostalAddress", "streetAddress": "75A Orchard St", "addressLocality": "New York", "addressRegion": "NY", "postalCode": "10002", "addressCountry": "US" } }
+  }
+  </script> <!-- facts for Google, all from his own site -->
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>                             <!-- keyboard shortcut past the header -->
+  <aside class="concept" aria-label="About this concept"><p>Concept homepage by <a href="https://guerz.lol/websites.html">Guerz</a>. Not Matt Truiano's official site.</p></aside> <!-- honest banner, in its own landmark -->
+
+  <header class="top">
+    <a class="brand" href="#main">Matt Truiano</a>                             <!-- his name -->
+    <nav class="nav" aria-label="Main">                                        <!-- page sections -->
+      <a href="#work">Work</a>
+      <a href="#booking">Booking</a>
+      <a href="#studio">Studio</a>
+      <a href="http://matttruiano.bigcartel.com/">Merch</a>                    <!-- his real shop -->
+    </nav>
+    <a class="btn btn-main" href="https://form.jotform.com/mtruiano/tattoo-request-form-">Request a tattoo</a> <!-- his real request form -->
+  </header>
+
+  <main id="main" tabindex="-1">
+    <!-- HERO: the stencil and the lamp. Move the light, see the healed piece under it. -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="words">
+        <h1 id="hero-title">Every piece starts as a stencil.</h1>             <!-- the idea -->
+        <p class="lede">Neotraditional tattoos by Matt Truiano at No Idols Tattoo, Orchard Street, New York. Drawings are done the morning of your appointment.</p> <!-- who, what, where; the last line is from his site -->
+        <p class="hint" id="hint" role="status">Move the lamp over the stencil.</p> <!-- what to do; screen readers hear it change -->
+        <div class="controls">
+          <button type="button" class="btn btn-main" id="light">Light it up</button> <!-- shows the whole piece -->
+          <button type="button" class="btn" id="next">Next stencil</button>     <!-- the next piece -->
+        </div>
+        <p class="count"><span id="num">1</span> of 5</p>                    <!-- which piece -->
+      </div>
+      <figure class="lamp">
+        <canvas id="sheet" role="img" aria-label="Stencil 1 of 5: a rat among red roses on an upper arm. Move the lamp to see the finished tattoo."></canvas> <!-- drawn by the script -->
+        <figcaption id="cap">Rat and roses, upper arm.</figcaption>          <!-- what the piece is -->
+      </figure>
+    </section>
+
+    <!-- THE WORK -->
+    <section class="work" id="work" aria-labelledby="work-title">
+      <h2 id="work-title">Healed and fresh, start to finish</h2>
+      <p>Big work is where he lives: back pieces, sleeves, full legs. Every photo here is from <a href="https://matttruiano.com/section/51898-Tattoos.html">his portfolio</a>.</p>
+      <ul class="grid">
+        <li><img src="images/w-backpiece-raven.jpg" alt="Back piece: a raven beside a woman in gold jewelry" width="360" height="480" loading="lazy"></li>
+        <li><img src="images/w-thigh-tiger.jpg" alt="Thigh piece with a woman's portrait over a roaring tiger and flowers" width="360" height="480" loading="lazy"></li>
+        <li><img src="images/w-sleeve-sage.jpg" alt="Full sleeve with a bearded old man's portrait" width="370" height="480" loading="lazy"></li>
+        <li><img src="images/w-hip-snake-peony.jpg" alt="Hip and thigh piece of a snake wrapped through peonies" width="370" height="480" loading="lazy"></li>
+        <li><img src="images/w-backpiece-woman.jpg" alt="Full back piece of a woman's face framed by orange flowers" width="360" height="480" loading="lazy"></li>
+        <li><img src="images/w-calves-cathedral.jpg" alt="Matching calf pieces with cathedral spires and flowers" width="384" height="480" loading="lazy"></li>
+        <li><img src="images/w-chest-moth.jpg" alt="Chest piece of a moth with peonies on each side" width="384" height="480" loading="lazy"></li>
+        <li><img src="images/w-sleeve-skull-lady.jpg" alt="Sleeve with a woman's face over a skull" width="360" height="480" loading="lazy"></li>
+        <li><img src="images/w-back-cat-peony.jpg" alt="Back and hip piece of a cat and a large pink peony" width="320" height="480" loading="lazy"></li>
+        <li><img src="images/w-leg-sleeve.jpg" alt="Full leg sleeve with a woman's portrait and roses" width="384" height="480" loading="lazy"></li>
+        <li><img src="images/w-back-portrait.jpg" alt="Back piece of a woman's face behind orange flowers" width="320" height="480" loading="lazy"></li>
+        <li><img src="images/w-back-shoulders.jpg" alt="Full back piece in red and gold across the shoulders" width="244" height="480" loading="lazy"></li>
+      </ul>
+    </section>
+
+    <!-- BOOKING: the rules are his, from his contact page -->
+    <section class="booking" id="booking" aria-labelledby="booking-title">
+      <h2 id="booking-title">How booking works</h2>
+      <ol class="steps">
+        <li><strong>Send the request form.</strong> It tells Matt what you want and speeds things up. Sending it doesn't guarantee an appointment.</li>
+        <li><strong>Pay the deposit.</strong> It's needed before an appointment is made or any drawing starts. If your tattoo takes more than one sitting, the deposit comes off the cost at the last one.</li>
+        <li><strong>Need to move it?</strong> Deposits aren't refundable, but they transfer to a new date with at least 48 hours' notice.</li>
+        <li><strong>Show up.</strong> Your drawing is done the morning of your appointment.</li>
+      </ol>
+      <p class="go"><a class="btn btn-main" href="https://form.jotform.com/mtruiano/tattoo-request-form-">Request a tattoo</a> <a class="btn" href="mailto:matt@matttruiano.com">Email matt@matttruiano.com</a></p>
+    </section>
+
+    <!-- STUDIO -->
+    <section class="studio" id="studio" aria-labelledby="studio-title">
+      <div>
+        <h2 id="studio-title">No Idols Tattoo</h2>
+        <address>75A Orchard Street<br>New York, NY 10002</address>
+        <p>On the Lower East Side.</p>
+        <p class="go"><a class="btn btn-main" href="https://www.google.com/maps/dir/?api=1&amp;destination=75A+Orchard+St+New+York+NY+10002">Get directions</a> <a class="btn" href="http://matttruiano.bigcartel.com/">Shop merch</a></p>
+      </div>
+      <iframe title="Map to No Idols Tattoo, 75A Orchard St, New York" src="https://www.google.com/maps?q=75A+Orchard+St+New+York+NY+10002&amp;output=embed" loading="lazy"></iframe> <!-- map -->
+    </section>
+  </main>
+
+  <footer class="foot">
+    <p>Design and code by <a href="https://guerz.lol/">Guerz</a>. Tattoo photos from Matt Truiano's portfolio at <a href="https://matttruiano.com/">matttruiano.com</a>. The stencils are drawn by the page from those photos.</p>
+  </footer>
+  <script src="js/lamp.js?v=20261225a" defer></script>                         <!-- the lamp -->
+</body>
+</html>
